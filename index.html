@@ -65,6 +65,8 @@ h2{font-size:clamp(30px,4vw,44px);font-weight:800;margin-bottom:44px;padding-bot
 .video-badge{display:inline-block;color:var(--red);border:1px solid rgba(215,38,61,.4);font-size:11px;font-weight:600;padding:3px 12px;border-radius:20px;margin-bottom:10px}
 .video-info h3{font-size:18px;margin-bottom:6px}
 .video-info p{font-size:13px;color:var(--muted)}
+.video-featured.grapplr{border-color:var(--red);box-shadow:0 0 32px rgba(215,38,61,.18)}
+.video-featured.grapplr .video-info{align-self:center;padding:28px}
 .video-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:20px}
 .video-card{background:var(--card);border:1px solid var(--border);border-radius:8px;overflow:hidden;transition:border-color .25s,transform .25s}
 .video-card:hover{border-color:var(--red);transform:translateY(-3px)}
@@ -147,6 +149,7 @@ footer{flex-direction:column;gap:6px;text-align:center}}
     <p class="hero-sub">Building immersive 2D &amp; 3D games with Unity and C#. Currently interning at DevSynt — turning game mechanics ideas into playable reality.</p>
     <div class="hero-actions">
       <a href="#projects" class="btn btn-primary">View Projects</a>
+      <a href="https://palestric.itch.io/grapplr" target="_blank" rel="noopener" class="btn btn-ghost">Play GRAPPLR</a>
       <a href="#contact" class="btn btn-ghost">Get In Touch</a>
     </div>
   </div>
@@ -184,6 +187,11 @@ footer{flex-direction:column;gap:6px;text-align:center}}
       <p>Grapple-based parkour game with a title screen, 15 levels, and fast momentum-driven movement. Playable on itch.io.</p>
       <div class="project-features">
         <span class="feature-chip">Grapple Mechanic</span><span class="feature-chip">15 Levels</span><span class="feature-chip">Parkour</span><span class="feature-chip">C#</span>
+      </div>
+      <div class="video-links">
+        <a class="video-link" href="https://palestric.itch.io/grapplr" target="_blank" rel="noopener">▶ Play on itch.io</a>
+        <a class="video-link" href="https://github.com/palestric07/Grapplr" target="_blank" rel="noopener">&lt;/&gt; GitHub Repo</a>
+        <a class="video-link" href="https://youtu.be/4es8yPjHsUE" target="_blank" rel="noopener">▶ Watch Trailer</a>
       </div>
     </div>
 
@@ -248,6 +256,23 @@ footer{flex-direction:column;gap:6px;text-align:center}}
   <div class="section-label">In Action</div>
   <h2>Gameplay Videos</h2>
 
+  <div class="video-featured grapplr">
+    <div>
+      <div class="video-thumb"><iframe src="https://www.youtube.com/embed/4es8yPjHsUE" title="GRAPPLR trailer" loading="lazy" allowfullscreen allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe></div>
+    </div>
+    <div class="video-info">
+      <div class="video-badge">Featured · Latest Game</div>
+      <h3>GRAPPLR</h3>
+      <p>Grapple and parkour through 15 levels of fast, momentum-driven movement. Watch the trailer, play it on itch.io, or check the source code.</p>
+      <div class="video-chips"><span class="feature-chip">Unity</span><span class="feature-chip">Grapple</span><span class="feature-chip">Parkour</span><span class="feature-chip">15 Levels</span></div>
+      <div class="video-links">
+        <a class="video-link" href="https://palestric.itch.io/grapplr" target="_blank" rel="noopener">▶ Play on itch.io</a>
+        <a class="video-link" href="https://github.com/palestric07/Grapplr" target="_blank" rel="noopener">&lt;/&gt; GitHub Repo</a>
+        <a class="video-link" href="https://youtu.be/4es8yPjHsUE" target="_blank" rel="noopener">Open on YouTube</a>
+      </div>
+    </div>
+  </div>
+
   <div class="video-featured">
     <div>
       <div class="video-thumb"><iframe src="https://www.youtube.com/embed/VoaURrQKURo" title="Velocity Rogue" loading="lazy" allowfullscreen allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe></div>
@@ -270,19 +295,6 @@ footer{flex-direction:column;gap:6px;text-align:center}}
   </div>
 
   <div class="video-grid">
-
-    <div class="video-card hot">
-      <div class="video-thumb"><iframe src="https://www.youtube.com/embed/4es8yPjHsUE" title="GRAPPLR trailer" loading="lazy" allowfullscreen allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe></div>
-      <div class="video-card-body">
-        <span class="video-card-tag">Unity · Parkour</span>
-        <h4>GRAPPLR</h4>
-        <p>Grapple and parkour through 15 levels. Watch the trailer, play it on itch.io, or check the source code.</p>
-        <div class="video-links">
-          <a class="video-link" href="https://palestric.itch.io/grapplr" target="_blank" rel="noopener">▶ Play on itch.io</a>
-          <a class="video-link" href="https://github.com/palestric07/Grapplr" target="_blank" rel="noopener">&lt;/&gt; GitHub Repo</a>
-        </div>
-      </div>
-    </div>
 
     <div class="video-card">
       <div class="video-thumb"><iframe src="https://www.youtube.com/embed/B0rPV4agwZU" title="Shadow Hollow" loading="lazy" allowfullscreen allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe></div>
