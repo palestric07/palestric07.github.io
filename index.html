@@ -264,7 +264,6 @@ nav{z-index:100}
     <span class="kanji">月読 · 天照 · 須佐能乎</span>
   </div>
 </section>
-<div class="feathers" id="feathers" aria-hidden="true"></div>
 
 <div class="stats">
   <div class="stat"><div class="stat-num">7+</div><div class="stat-label">Unity Projects</div></div>
@@ -570,22 +569,6 @@ nav{z-index:100}
       b.innerHTML='<path d="M0 10C8 0 14 2 20 10C26 2 32 0 40 10C32 6 26 8 20 14C14 8 8 6 0 10Z"/>';
       b.style.cssText='top:'+(8+Math.random()*40)+'%;--d:'+(16+Math.random()*10)+'s;--dl:-'+Math.random()*20+'s;--dy:'+(Math.random()*80-40)+'px;width:'+(22+Math.random()*20)+'px';
       f.appendChild(b);
-    }
-  })();
-</script>
-<script>
-  // Falling red feathers
-  (function(){
-    const box=document.getElementById('feathers');
-    if(!box||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
-    const n=innerWidth<768?7:14;
-    for(let i=0;i<n;i++){
-      const w=14+Math.random()*22;
-      const el=document.createElementNS('http://www.w3.org/2000/svg','svg');
-      el.setAttribute('viewBox','0 0 20 60');el.setAttribute('class','feather');
-      el.innerHTML='<path d="M10 0C19 14 19 40 10 60C1 40 1 14 10 0Z"/><path d="M10 6V58" stroke="#050507" stroke-width=".8" fill="none"/>';
-      el.style.cssText='left:'+Math.random()*100+'%;--w:'+w+'px;--o:'+(.45+Math.random()*.5)+';--d:'+(12+Math.random()*14)+'s;--delay:-'+Math.random()*20+'s;--r0:'+Math.random()*360+'deg;--sway:'+(Math.random()*160-80)+'px';
-      box.appendChild(el);
     }
   })();
 </script>
